@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src = "mercado.js"></script>
+    <h1>Mercado</h1>
+    <h3>Cadastrando os produtos</h3>
+    <label>Qual é o nome do produto?</label>
+    <input type = "text" id = "nomeProduto">
+    <p></p>
+    <label>Qual é o preço desse produto?</label>
+    <input type = "number" id = "preçoProduto">
+    <button onclick = "cadastrar()">Cadastrar</button>
+
+    <h3>Comprando produtos</h3>
+    <label>Produto:</label>
+    <select id = "produto"></select>
+    <label id = "preçoDoProduto"></label>
+    <p></p>
+    <button onclick = "preço();">Ver o preço</button>
+    <button onclick = "carrinho()">Carrinho</button>
+
+    <h3>Carrinho</h3>
+    <p id = "carrinho"></p>
+    <button onclick = "total()">Total</button>
+    <label id = "total"></label>
+
+    <h3>Pagamento</h3>
+    <label>Quanto você vai dar de dinheiro?</label>
+    <input type = "number" id = "quantidadeDinheiro">
+    <button onclick = "pagar()">Pagar</button>
+    <p id = "mensagem"></p>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supermercado</title>
+</head>
+<body>
+    <h1>Supermercado</h1>
+    
+    <h3>Cadastrando os produtos</h3>
+
+    <label>Digite o nome do produto:</label>
+    <input type = "text" id = "nomeProduto">
+    <label id = "nomeInválido"></label>
+    <p></p>
+    <label>Digite o preço do produto:</label>
+    <input type = "number" id = "preçoProduto">
+    <p></p>
+    <label>Digite o estoque do produto:</label>
+    <input type = "number" id = "estoqueProduto">
+    <p></p>
+    <button onclick = "cadastrar()">Cadastrar</button>
+
+    <h3>Escolhendo os produtos</h3>
+    
+    <label>Produtos:</label>
+    <select id = "produto"></select>
+    <label>Quantidade:</label>
+    <button onclick = "menos()">-</button>
+    <label id = "quantidade">0</label>
+    <button onclick = "mais()">+</button>
+    <label id = "limite"></label>
+    <p></p>
+    <label>Estoque: </label>
+    <label id = "estoque"></label>
+    <p></p>
+    <label>Preço: R$ </label>
+    <label id = "preço"></label>
+    <p></p>
+    <button onclick = "estoque()">Ver o estoque</button>
+    <button onclick = "preço();">Ver o preço</button>
+    <button onclick = "carrinho()">Carrinho</button>
+    <label id = "alerta"></label>
+
+    <h3>Carrinho</h3>
+    <label id = "carrinho"></label>
+    <p></p>
+    <button onclick = "total()">Total</button>
+    <label id = "total"></label>
+
+    <h3>Pagamento</h3>
+    <label>Quanto você vai dar de dinheiro?</label>
+    <input type = "number" id = "quantidadeDinheiro">
+    <button onclick = "pagar()">Pagar</button>
+    <p id = "mensagem"></p>
+
+    <script src = "supermercado.js"></script>
+</body>
+</html>

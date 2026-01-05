@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boletim</title>
+  </head>
+  <body>
+    <script src="boletim.js"></script>
+    <h1>Cadastro de estudantes</h1>
+
+    <label>Nome do aluno:</label>
+    <input type="text" id="nome" />
+    <button onclick="cadastrarNome()">Cadastrar nome</button>
+    <p id="nomeIgual"></p>
+    <p></p>
+    <label>Nomes:</label>
+    <select id="alunosCadastrados"></select>
+    <p></p>
+    <label>Matéria</label>
+    <select id="disciplina">
+      <option value="Filosofia">Filosofia</option>
+      <option value="Física">Física</option>
+      <option value="História">História</option>
+      <option value="Linguagem de Programação">Linguagem de Programação</option>
+      <option value="Língua Portuguesa">Língua Portuguesa</option>
+      <option value="Matemática">Matemática</option>
+      <option value="Química">Química</option>
+      <option value="Rede de Computadores">Rede de Computadores</option>
+      <option value="Sistemas Operacionais">Sistemas Operacionais</option>
+      <option value="Sociologia">Sociologia</option>
+      <option value="Suporte de Computadores">Suporte de Computadores</option>
+    </select>
+    <label>Conceito:</label>
+    <select id="conceito">
+      <option value="A">A</option>
+      <option value="B">B</option>
+      <option value="C">C</option>
+      <option value="D">D</option>
+    </select>
+    <label>Porcentagem de faltas:</label>
+    <input type="number" id="faltas" />
+    <button onclick="cadastrarDisciplina()">Cadastrar disciplina</button>
+    <p></p>
+    <button onclick="cadastrar()">Cadastrar</button>
+    <label id="cadastrarErro"></label>
+    <p></p>
+    <label>Aluno:</label>
+    <select id="estudante"></select>
+    <button onclick="mostrar()">Mostrar</button>
+
+    <div id="tabela">
+      <p></p>
+    </div>
+  </body>
+</html>

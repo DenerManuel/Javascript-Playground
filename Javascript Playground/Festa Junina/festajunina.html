@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src = "festajunina.js"></script>
+    <h2>Festa Junina</h2>
+    <h2>Cadastrando os produtos</h2>
+    <label>Qual é o nome do produto?</label>
+    <input type = "text" id = "nomeProduto">
+    <p></p>
+    <label>Qual é o preço desse produto?</label>
+    <input type = "number" id = "preçoProduto">
+    <label>Qa</label>
+    <button onclick = "cadastrar()">Cadastrar</button>
+    <h2>Comprando produtos</h2>
+    <label>Produto:</label>
+    <select id = "produto"></select>
+    <label>Quantidade:</label>
+    <input type="number" id="qtd" min="1" max="5">
+    <button id="comprar" onclick = "comprar()">Comprar</button>
+
+    <label id = "comprado"></label>
+</body>
+</html>

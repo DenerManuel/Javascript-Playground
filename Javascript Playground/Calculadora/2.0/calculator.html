@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="stylesheet" href="calculator.css" />
+      <title>Calculadora</title>
+   </head>
+   <body>
+      <header id="title"><h1>Meu primeiro projeto</h1></header>
+
+      <main id="main">
+         <header>
+            <h2>Calculadora Básica</h2>
+         </header>
+         <main>
+            <input
+               id="number1"
+               type="number"
+               placeholder="Digite o primeiro número"
+            />
+            <br /><br />
+            <input
+               id="number2"
+               type="number"
+               placeholder="Digite o segundo número"
+            />
+         </main>
+         <br />
+         <footer>
+            <button onclick="calculator('addition')">Adição</button>
+            <button onclick="calculator('subtraction')">Subtração</button>
+            <button onclick="calculator('multiplication')">
+               Multiplicação
+            </button>
+            <br /><br />
+            <button onclick="calculator('division')">Divisão</button>
+            <button onclick="calculator('percentage')">Porcentagem</button>
+            <button onclick="calculator('potency')">Potência</button>
+         </footer>
+      </main>
+
+      <footer id="footer">
+         <p id="response">O resultado será exibido aqui.</p>
+      </footer>
+      <script src="calculator.js"></script>
+   </body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="supermarket.css" />
+    <title>Supermarket</title>
+  </head>
+  <body>
+    <header id="header">
+      <h1>Supermercado</h1>
+    </header>
+
+    <main id="main">
+      <div id="cadastro">
+        <h3>Cadastrando Produtos</h3>
+
+        <input type="text" placeholder="Digite o nome do produto" />
+        <br /><br />
+        <input type="number" placeholder="Digite o preço do produto" />
+        <br /><br />
+        <input type="number" placeholder="Digite o estoque do produto" />
+        <br /><br />
+
+        <button>Cadastrar</button>
+      </div>
+          <h3>Escolhendo os produtos</h3>
+
+          
+          <label>Produtos:</label>
+          <select id="selectDeProdutos"></select>
+          
+
+          <label>Quantidade:</label>
+          
+          <button>-</button>
+          <label>0</label>
+          <button>+</button>
+
+
+          <label id="mensagemEscolha"></label>
+          <br /><br />
+          
+          <label id="mostrarEstoque">Estoque:</label>
+          <br /><br />
+          <label id="mostrarPreco">Preço: R$</label>
+          <br><br>
+
+
+          <button>Ver o estoque</button>
+          <button>Ver o preço</button>
+          <button>Colocar no Carrinho</button>
+      </div>
+    </main>
+  </body>
+</html>

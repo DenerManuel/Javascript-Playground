@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equação Torricelli</title>
+</head>
+<body>
+    <script src = "torricelli.js"></script>
+    <h2>Equações de Física - Torricelli</h2>
+    <h3>Torricelli para saber velocidade final</h3>
+    <label>Qual é a velocidade inicial?</label>
+    <input type = "number" id = "t vf vi">
+    <label>Qual é a aceleração?</label>
+    <input type = "number" id = "t vf a">
+    <p></p>
+    <label>Qual é o Delta S?</label>
+    <input type = "number" id = "t vf ds">
+    <button onclick = "torricelliVF()">Calcular velocidade final</button>
+    <p id = "t vf r">O resultado será exibido aqui.</p>
+    <h3>Torricelli para saber a velocidade inicial</h3>
+    <label>Qual é a velocidade final?</label>
+    <input type = "number" id = "t vi vf">
+    <label>Qual é a aceleração?</label>
+    <input type = "number" id = "t vi a">
+    <p></p>
+    <label>Qual é o Delta S</label>
+    <input type = "number" id = "t vi ds">
+    <button onclick = "torricelliVI()">Calcular velocidade inicial</button>
+    <p id = "t vi r">O resultado será exibido aqui.</p>
+    <h3>Torricelli para saber aceleração</h3>
+    <label>Qual é a velocidade final?</label>
+    <input type = "number" id = "t a vf">
+    <label>Qual é a velocidade inicial?</label>
+    <input type = "number" id = "t a vi">
+    <p></p>
+    <label>Qual é o Delta S?</label>
+    <input type = "number" id = "t a ds">
+    <button onclick = "torricelliA()">Calcular aceleração</button>
+    <p id = "t a r">O resultado será exibido aqui.</p>
+    <h3>Torricelli para saber o Delta S</h3>
+    <label>Qual é a velocidade final?</label>
+    <input type = "number" id = "t ds vf">
+    <label>Qual é a velocidade inicial?</label>
+    <input type = "number" id = "t ds vi">
+    <p></p>
+    <label>Qual é a aceleração?</label>
+    <input type = "number" id = "t ds a">
+    <button onclick = "torricelliDS()">Calcular Delta S</button>
+    <p id = "t ds r">O resultado será exibido aqui.</p>
+</body>
+</html>
